@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-primary: #007DFF;
+  --color-bg-base: #F1F3F5;
+  --color-text-main: #1A1A1A;
+  --color-border-light: #E5E5E5;
+}
+
+@layer base {
+  body {
+    @apply bg-[#F1F3F5] text-[#1A1A1A] font-sans antialiased overflow-hidden;
+  }
+}

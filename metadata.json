@@ -1,0 +1,6 @@
+{
+  "name": "备忘通 MemoPro",
+  "description": "主打语音速记与 AI 智能复盘的轻量化极简智能备忘录。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
